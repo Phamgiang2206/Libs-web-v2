@@ -1,1 +1,2 @@
-# Libs-web-v2
+# LIB’S Digital Web v2 — staging
+Node.js 20+, no dependencies. Run `ADMIN_KEY=your-private-key npm start`, open http://localhost:3000. On Render use npm install / npm start, set ADMIN_KEY, upload all files preserving public/index.html and data/orders.json. Use a new repository. Test with fictitious customer data only. JSON storage is ephemeral on free Render. Menu and 15,000 VND shipping are provisional. QR is simulated; membership, rewards, real payment, KiotViet, database and native apps are not implemented. No real product photos supplied. npm test creates a test order; run only in a disposable local copy.
